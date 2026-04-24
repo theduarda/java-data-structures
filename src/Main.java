@@ -1,27 +1,39 @@
 public class Main {
-    public static void main(String[] args) {
-        System.out.println("=== Testando Lista Encadeada ===");
-        ListaEncadeada lista = new ListaEncadeada();
 
-        System.out.println("Tamanho inicial: " + lista.tamanho());
-
-        System.out.println("\nInserindo elementos: 10, 20, 30");
-        lista.inserir(10);
-        lista.inserir(20);
-        lista.inserir(30);
-        lista.imprimir();
-
-        System.out.println("Tamanho após inserções: " + lista.tamanho());
-
-        System.out.println("\nRemovendo elemento (20):");
-        lista.remover(20);
-        lista.imprimir();
-
-        System.out.println("Tamanho após remoção: " + lista.tamanho());
+    // Método que você forneceu
+    public static boolean isPalindromo(String palavra) {
+        String limpa = palavra.replaceAll("\\s+", "").toLowerCase();
+        PilhaChar pilha = new PilhaChar(limpa.length()); // Assumindo uma pilha de caracteres
         
-        System.out.println("\nTestando método contem:");
-        System.out.println("A lista contém o valor 10? " + lista.contem(10));
-        System.out.println("A lista contém o valor 30? " + lista.contem(30));
-        System.out.println("A lista contém o valor 50? " + lista.contem(50));
+        for (char c : limpa.toCharArray()) pilha.push(c);
+        
+        StringBuilder invertida = new StringBuilder();
+        while (!pilha.isEmpty()) invertida.append(pilha.pop());
+        
+        return limpa.equals(invertida.toString());
+    }
+
+    public static void main(String[] args) {
+        System.out.println("=== Inversão de Palavra com Pilha ===");
+        
+        // O programa que lê a palavra e imprime de trás para frente
+        String palavra = "ALGORITMO";
+        PilhaChar pilha = new PilhaChar(palavra.length());
+        
+        for (char c : palavra.toCharArray()) {
+            pilha.push(c);
+        }
+        
+        StringBuilder palavraInvertida = new StringBuilder();
+        while (!pilha.isEmpty()) {
+            palavraInvertida.append(pilha.pop());
+        }
+        
+        System.out.println("Entrada: " + palavra + " -> Saída: " + palavraInvertida.toString());
+
+        System.out.println("\n=== Testando o seu método isPalindromo ===");
+        System.out.println("OVO -> " + isPalindromo("OVO"));
+        System.out.println("A sacada da casa -> " + isPalindromo("A sacada da casa"));
+        System.out.println("JAVA -> " + isPalindromo("JAVA"));
     }
 }
