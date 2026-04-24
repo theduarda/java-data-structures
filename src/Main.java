@@ -1,38 +1,38 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("=== Testando Pilha Array ===");
-        PilhaArray pilha = new PilhaArray(3);
+        System.out.println("=== Testando Fila Array ===");
+        FilaArray fila = new FilaArray(3);
 
-        System.out.println("\nTentando desempilhar de uma pilha vazia:");
+        System.out.println("\nTentando desenfileirar de uma fila vazia:");
         try {
-            pilha.pop();
+            fila.dequeue();
         } catch (RuntimeException e) {
             System.out.println(e.getMessage());
         }
 
-        System.out.println("\nEmpilhando elementos: 10, 20, 30");
-        pilha.push(10);
-        pilha.push(20);
-        pilha.push(30);
+        System.out.println("\nEnfileirando elementos: 10, 20, 30");
+        fila.enqueue(10);
+        fila.enqueue(20);
+        fila.enqueue(30);
 
-        System.out.println("Elemento no topo (peek): " + pilha.peek());
+        System.out.println("Primeiro da fila (peek): " + fila.peek());
 
-        System.out.println("\nTentando empilhar em uma pilha cheia (40):");
+        System.out.println("\nTentando enfileirar em uma fila cheia (40):");
         try {
-            pilha.push(40);
+            fila.enqueue(40);
         } catch (RuntimeException e) {
             System.out.println(e.getMessage());
         }
 
-        System.out.println("\nDesempilhando elementos:");
-        System.out.println("Removido: " + pilha.pop());
-        System.out.println("Novo topo (peek): " + pilha.peek());
-        System.out.println("Removido: " + pilha.pop());
-        System.out.println("Removido: " + pilha.pop());
-
-        System.out.println("\nTentando consultar o topo de uma pilha vazia:");
+        System.out.println("\nDesenfileirando elementos:");
+        System.out.println("Removido: " + fila.dequeue());
+        System.out.println("Novo primeiro (peek): " + fila.peek());
+        System.out.println("Removido: " + fila.dequeue());
+        System.out.println("Removido: " + fila.dequeue());
+        
+        System.out.println("\nTentando consultar primeiro de uma fila vazia:");
         try {
-            pilha.peek();
+            fila.peek();
         } catch (RuntimeException e) {
             System.out.println(e.getMessage());
         }
