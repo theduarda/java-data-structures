@@ -69,4 +69,16 @@ public class ListaEncadeada {
         }
         System.out.println("null");
     }
+    // Verifica se um determinado valor está presente na lista
+    public boolean contem(int valor) {
+        No atual = this.cabeca;
+        while (atual != null) {
+            if (atual.valor == valor) {
+                return true; // Valor encontrado
+            }
+            atual = atual.proximo;
+        }
+        return false; // Valor não encontrado
+    }
+
 }
