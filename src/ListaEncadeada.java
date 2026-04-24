@@ -1,5 +1,5 @@
 public class ListaEncadeada {
-    private No cabeca;
+    No cabeca;
 
     public ListaEncadeada() {
         this.cabeca = null;
