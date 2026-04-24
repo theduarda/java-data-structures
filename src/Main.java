@@ -1,40 +1,26 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("=== Testando Fila Array ===");
-        FilaArray fila = new FilaArray(3);
+        System.out.println("=== Testando Lista Encadeada ===");
+        ListaEncadeada lista = new ListaEncadeada();
 
-        System.out.println("\nTentando desenfileirar de uma fila vazia:");
-        try {
-            fila.dequeue();
-        } catch (RuntimeException e) {
-            System.out.println(e.getMessage());
-        }
+        System.out.println("Tamanho inicial: " + lista.tamanho());
 
-        System.out.println("\nEnfileirando elementos: 10, 20, 30");
-        fila.enqueue(10);
-        fila.enqueue(20);
-        fila.enqueue(30);
+        System.out.println("\nInserindo elementos: 10, 20, 30");
+        lista.inserir(10);
+        lista.inserir(20);
+        lista.inserir(30);
+        lista.imprimir();
 
-        System.out.println("Primeiro da fila (peek): " + fila.peek());
+        System.out.println("Tamanho após inserções: " + lista.tamanho());
 
-        System.out.println("\nTentando enfileirar em uma fila cheia (40):");
-        try {
-            fila.enqueue(40);
-        } catch (RuntimeException e) {
-            System.out.println(e.getMessage());
-        }
+        System.out.println("\nRemovendo elemento (20):");
+        lista.remover(20);
+        lista.imprimir();
 
-        System.out.println("\nDesenfileirando elementos:");
-        System.out.println("Removido: " + fila.dequeue());
-        System.out.println("Novo primeiro (peek): " + fila.peek());
-        System.out.println("Removido: " + fila.dequeue());
-        System.out.println("Removido: " + fila.dequeue());
+        System.out.println("Tamanho após remoção: " + lista.tamanho());
         
-        System.out.println("\nTentando consultar primeiro de uma fila vazia:");
-        try {
-            fila.peek();
-        } catch (RuntimeException e) {
-            System.out.println(e.getMessage());
-        }
+        System.out.println("\nTestando método contem:");
+        System.out.println("A lista contém 10? " + lista.contem(10));
+        System.out.println("A lista contém 50? " + lista.contem(50));
     }
 }

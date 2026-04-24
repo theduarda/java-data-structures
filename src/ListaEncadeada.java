@@ -69,6 +69,7 @@ public class ListaEncadeada {
         }
         System.out.println("null");
     }
+
     // Verifica se um determinado valor está presente na lista
     public boolean contem(int valor) {
         No atual = this.cabeca;
@@ -81,4 +82,16 @@ public class ListaEncadeada {
         return false; // Valor não encontrado
     }
 
+    // Percorre todos os nós e retorna a quantidade total de elementos armazenados
+    public int tamanho() {
+        int contador = 0;
+        No atual = this.cabeca;
+        
+        while (atual != null) {
+            contador++;
+            atual = atual.proximo;
+        }
+        
+        return contador;
+    }
 }
