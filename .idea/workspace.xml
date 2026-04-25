@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="658fc574-726f-4222-9ee2-1335d38e23a1" name="Changes" comment=" Implementa lógica para separar e inverter letras e dígitos. Resolve desafio de reorganização de lista com Fila e Pilha" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <excluded-from-favorite>
+      <branch-storage>
+        <map>
+          <entry type="LOCAL">
+            <value>
+              <list>
+                <branch-info repo="$PROJECT_DIR$" source="master" />
+              </list>
+            </value>
+          </entry>
+        </map>
+      </branch-storage>
+    </excluded-from-favorite>
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;theduarda&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/theduarda/java-data-structures.git&quot;,
+    &quot;accountId&quot;: &quot;e2cd6e8e-9b83-44bd-80b4-fbe9dbfca491&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3Cog6kjCGXnhIDV6yeeKu3y6FZl" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/eduar/IdeaProjects/DataStructures/src/Main.java",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.28238.7" />
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-IU-252.28238.7" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="658fc574-726f-4222-9ee2-1335d38e23a1" name="Changes" comment="" />
+      <created>1777057165330</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777057165330</updated>
+      <workItem from="1777057166601" duration="6470000" />
+      <workItem from="1777075499423" duration="404000" />
+    </task>
+    <task id="LOCAL-00001" summary="No.java: Implementa a estrutura básica que armazena um valor inteiro (valor) e um ponteiro para o próximo nó da lista (proximo).">
+      <option name="closed" value="true" />
+      <created>1777059194390</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059194390</updated>
+    </task>
+    <task id="LOCAL-00002" summary=" Implementa a lista propriamente dita com os métodos: inserir, remover e imprimir">
+      <option name="closed" value="true" />
+      <created>1777059267070</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059267070</updated>
+    </task>
+    <task id="LOCAL-00003" summary="NoDuplo.java: Estrutura criada para armazenar o valor inteiro (valor) e as referências para os dois sentidos: para o nó posterior (proximo) e para o nó anterior (anterior).">
+      <option name="closed" value="true" />
+      <created>1777059347190</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059347190</updated>
+    </task>
+    <task id="LOCAL-00004" summary=" ListaDuplamenteEncadeada.java: Implementei a estrutura contendo ponteiros tanto para o primeiro elemento (cabeca) quanto para o último elemento (cauda), facilitando as operações nas duas extremidades.">
+      <option name="closed" value="true" />
+      <created>1777059387900</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059387900</updated>
+    </task>
+    <task id="LOCAL-00005" summary="l Main.java: Atualizei o arquivo para testar as novas funcionalidades, executando a inserção de elementos nas duas extremidades (início e fim) e atestando a integridade das referências bidirecionais chamando os métodos de impressão (direta e reversa).">
+      <option name="closed" value="true" />
+      <created>1777059415460</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059415460</updated>
+    </task>
+    <task id="LOCAL-00006" summary="gitignore">
+      <option name="closed" value="true" />
+      <created>1777059438026</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059438026</updated>
+    </task>
+    <task id="LOCAL-00007" summary="DataStructures">
+      <option name="closed" value="true" />
+      <created>1777059453200</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059453200</updated>
+    </task>
+    <task id="LOCAL-00008" summary="xml">
+      <option name="closed" value="true" />
+      <created>1777059462390</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059462390</updated>
+    </task>
+    <task id="LOCAL-00009" summary=" implementa estrutura de dados Pilha usando array de tamanho fixo">
+      <option name="closed" value="true" />
+      <created>1777059996470</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1777059996470</updated>
+    </task>
+    <task id="LOCAL-00010" summary="implementa Fila linear com array de tamanho fixo.">
+      <option name="closed" value="true" />
+      <created>1777060309649</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1777060309649</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Implementei um método que verifica se um determinado valor está&#10;presente na lista encadeada.">
+      <option name="closed" value="true" />
+      <created>1777060594489</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1777060594489</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Adicionei à lista encadeada um método que percorre todos os nós e&#10;retorna a quantidade total de elementos armazenados.">
+      <option name="closed" value="true" />
+      <created>1777060706652</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1777060706652</updated>
+    </task>
+    <task id="LOCAL-00013" summary=" adiciona métodos contem e tamanho na ListaEncadeada">
+      <option name="closed" value="true" />
+      <created>1777060900699</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1777060900699</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Implementei um programa que lê uma String e ultiliza a classe PilhaChar para imprimir a String de trás para frente.">
+      <option name="closed" value="true" />
+      <created>1777062010042</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1777062010042</updated>
+    </task>
+    <task id="LOCAL-00015" summary="refactor: substitui implementação manual por Stack nativa na inversão">
+      <option name="closed" value="true" />
+      <created>1777062417872</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1777062417872</updated>
+    </task>
+    <task id="LOCAL-00016" summary="FilaAtendimento:guarda o nome dos pacientes (String). Metodos: chegouPaciente e chamarProximo">
+      <option name="closed" value="true" />
+      <created>1777062620026</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1777062620026</updated>
+    </task>
+    <task id="LOCAL-00017" summary=" Remove um elemento de um array a partir de&#10;uma posição informada">
+      <option name="closed" value="true" />
+      <created>1777062786528</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1777062786528</updated>
+    </task>
+    <task id="LOCAL-00018" summary="Verificar se uma palavra é um palindromo.">
+      <option name="closed" value="true" />
+      <created>1777063302347</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1777063302347</updated>
+    </task>
+    <task id="LOCAL-00019" summary="programa que utiliza uma pilha para verificar se uma expressão&#10;possui parênteses balanceados. A expressão pode conter apenas os caracteres&#10;“(” e “)”.">
+      <option name="closed" value="true" />
+      <created>1777063429854</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1777063429854</updated>
+    </task>
+    <task id="LOCAL-00020" summary="Programa que lê uma sequência de número, armazena em uma lista encadeada e transfere esses valores para uma pilha e exibe em ordem invertida.">
+      <option name="closed" value="true" />
+      <created>1777063628683</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1777063628683</updated>
+    </task>
+    <task id="LOCAL-00021" summary=" Implementa lógica para separar e inverter letras e dígitos. Resolve desafio de reorganização de lista com Fila e Pilha">
+      <option name="closed" value="true" />
+      <created>1777063856238</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1777063856238</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="No.java: Implementa a estrutura básica que armazena um valor inteiro (valor) e um ponteiro para o próximo nó da lista (proximo)." />
+    <MESSAGE value=" Implementa a lista propriamente dita com os métodos: inserir, remover e imprimir" />
+    <MESSAGE value="NoDuplo.java: Estrutura criada para armazenar o valor inteiro (valor) e as referências para os dois sentidos: para o nó posterior (proximo) e para o nó anterior (anterior)." />
+    <MESSAGE value=" ListaDuplamenteEncadeada.java: Implementei a estrutura contendo ponteiros tanto para o primeiro elemento (cabeca) quanto para o último elemento (cauda), facilitando as operações nas duas extremidades." />
+    <MESSAGE value="l Main.java: Atualizei o arquivo para testar as novas funcionalidades, executando a inserção de elementos nas duas extremidades (início e fim) e atestando a integridade das referências bidirecionais chamando os métodos de impressão (direta e reversa)." />
+    <MESSAGE value="gitignore" />
+    <MESSAGE value="DataStructures" />
+    <MESSAGE value="xml" />
+    <MESSAGE value=" implementa estrutura de dados Pilha usando array de tamanho fixo" />
+    <MESSAGE value="implementa Fila linear com array de tamanho fixo." />
+    <MESSAGE value="Implementei um método que verifica se um determinado valor está&#10;presente na lista encadeada." />
+    <MESSAGE value="Adicionei à lista encadeada um método que percorre todos os nós e&#10;retorna a quantidade total de elementos armazenados." />
+    <MESSAGE value=" adiciona métodos contem e tamanho na ListaEncadeada" />
+    <MESSAGE value="Implementei um programa que lê uma String e ultiliza a classe PilhaChar para imprimir a String de trás para frente." />
+    <MESSAGE value="refactor: substitui implementação manual por Stack nativa na inversão" />
+    <MESSAGE value="FilaAtendimento:guarda o nome dos pacientes (String). Metodos: chegouPaciente e chamarProximo" />
+    <MESSAGE value=" Remove um elemento de um array a partir de&#10;uma posição informada" />
+    <MESSAGE value="Verificar se uma palavra é um palindromo." />
+    <MESSAGE value="programa que utiliza uma pilha para verificar se uma expressão&#10;possui parênteses balanceados. A expressão pode conter apenas os caracteres&#10;“(” e “)”." />
+    <MESSAGE value="Programa que lê uma sequência de número, armazena em uma lista encadeada e transfere esses valores para uma pilha e exibe em ordem invertida." />
+    <MESSAGE value=" Implementa lógica para separar e inverter letras e dígitos. Resolve desafio de reorganização de lista com Fila e Pilha" />
+    <option name="LAST_COMMIT_MESSAGE" value=" Implementa lógica para separar e inverter letras e dígitos. Resolve desafio de reorganização de lista com Fila e Pilha" />
+  </component>
+</project>
